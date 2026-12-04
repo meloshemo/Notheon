@@ -52,75 +52,84 @@
     <a href="privacy.html">English</a>
   </div>
 <h1>Gizlilik Politikası — Dev Aynası</h1>
-<p><strong>Son güncelleme:</strong> 28 Ağustos 2026</p>
-<p><strong>Yürürlük tarihi:</strong> yayın günü</p>
+<p><strong>Son güncelleme:</strong> 4 Aralık 2026 (sürüm 1.10.0)</p>
 <h2>Kısaca</h2>
-<p>Dev Aynası hiçbir kişisel veri toplamaz. Hesap açmanız gerekmez, e-posta</p>
-<p>istemez, reklam ve analiz izleyicisi içermez. Oyunun tuttuğu her şey</p>
-<p>(ilerlemeniz, en iyi süreleriniz, ayarlarınız) yalnızca kendi cihazınızda</p>
-<p>kalır.</p>
-<h2>1. Toplanan veriler</h2>
-<h3>1.1 Tek kişilik oyun</h3>
-<p>Hiçbir veri sunucuya gönderilmez. Aşağıdakiler tarayıcınızın yerel</p>
-<p>depolamasında (<code>localStorage</code>) yalnızca sizin cihazınızda saklanır:</p>
+<p>Hesap açmanız gerekmez, e-posta istenmez. Oyunun kendisi analiz ya da</p>
+<p>izleme aracı içermez. İlerlemeniz ve ayarlarınız yalnızca cihazınızda</p>
+<p>kalır. Cihazdan dışarı yalnızca üç şey çıkabilir ve üçü de sizin</p>
+<p>seçiminizle olur: Günün aynası sıralamasına ad yazarsanız sonucunuz,</p>
+<p>çevrimiçi yarışa girerseniz takma adınız ve konumunuz, ödüllü bir videoyu</p>
+<p>izlemeyi seçerseniz reklam ağının işlediği veriler (yalnızca Android).</p>
+<h2>1. Cihazınızda saklananlar</h2>
+<p>Aşağıdakiler cihazınızın yerel depolamasında (<code>localStorage</code>) tutulur, bize</p>
+<p>ulaşmaz:</p>
 <table><thead><tr><th>Anahtar</th><th>İçerik</th></tr></thead><tbody>
 <tr><td><code>dev-aynasi:en-iyi:&lt;bölüm&gt;</code></td><td>O bölümdeki en iyi süreniz (saniye)</td></tr>
 <tr><td><code>dev-aynasi:acilan</code></td><td>Açtığınız son bölümün numarası</td></tr>
 <tr><td><code>dev-aynasi:devam</code></td><td>Yarıda bıraktığınız oyun: bölüm, salon tohumu, geçen süre</td></tr>
-<tr><td><code>dev-aynasi:sonsuz-rekor</code></td><td>Sonsuz salonda geçtiğiniz oda sayısı rekoru</td></tr>
-<tr><td><code>dev-aynasi:ayarlar</code></td><td>Parlaklık, "az hareket" ve otomatik çözünürlük tercihleri</td></tr>
-<tr><td><code>dev-aynasi:dil</code></td><td>Dil seçiminiz (Türkçe ya da İngilizce)</td></tr>
-<tr><td><code>dev-aynasi:cevrimici</code></td><td>Çevrimiçi yarış alanlarına <strong>kendi yazdığınız</strong> takma ad, oda kodu ve sunucu adresi</td></tr>
+<tr><td><code>dev-aynasi:sonsuz-rekor</code></td><td>Sonsuz salondaki rekorunuz</td></tr>
+<tr><td><code>dev-aynasi:gunluk</code></td><td>Günün aynası seriniz ve son 60 günün ilk süreleri</td></tr>
+<tr><td><code>dev-aynasi:oyuncu</code></td><td>Cihazda rastgele üretilen oyuncu numarası (UUID)</td></tr>
+<tr><td><code>dev-aynasi:ad</code></td><td>Sıralama için yazdığınız ad</td></tr>
+<tr><td><code>dev-aynasi:ayarlar</code></td><td>Parlaklık, ses, titreşim, az hareket, çözünürlük ve kişiselleştirilmiş reklam tercihi</td></tr>
+<tr><td><code>dev-aynasi:dil</code></td><td>Dil seçiminiz</td></tr>
+<tr><td><code>dev-aynasi:cevrimici</code></td><td>Çevrimiçi yarış alanlarına yazdığınız takma ad, oda kodu, sunucu</td></tr>
 </tbody></table>
-<p>Bu kayıtlar bize ulaşmaz, başka kimseyle paylaşılmaz. Tarayıcınızın site</p>
-<p>verilerini temizlediğinizde (Android'de: uygulama verilerini silince)</p>
-<p>hepsi gider.</p>
-<p><code>dev-aynasi:cevrimici</code> içindeki takma ad yalnızca bir sonraki yarışta alanı</p>
-<p>sizin için önceden doldurmak üzere saklanır; siz çevrimiçi moda girmedikçe</p>
-<p>hiçbir yere gönderilmez.</p>
-<h3>1.2 Çevrimiçi yarış (multiplayer)</h3>
-<p>Çevrimiçi mod açıldığında, yalnızca oyunun çalışması için gereken şunlar</p>
-<p>sunucuya gönderilir ve <strong>yalnızca oyun sürerken bellekte tutulur</strong>:</p>
+<p>Uygulamayı silmek ya da verilerini temizlemek hepsini siler.</p>
+<h2>2. Günün aynası sıralaması</h2>
+<p>Günün aynasını bitirip sıralama için ad yazarsanız şu bilgiler sunucumuza</p>
+<p>gönderilir ve <strong>herkese açık sıralamada görünür</strong>:</p>
 <ul>
-<li>Girdiğiniz takma ad (kendiniz yazarsınız; gerçek adınız olmak zorunda değil)</li>
-<li>Salon içindeki konumunuz (x, y) ve bölümünüz</li>
-<li>Oda kodu ve süreniz</li>
+<li>Yazdığınız ad (en fazla 14 karakter; gerçek adınız olmak zorunda değil)</li>
+<li>Süreniz ve baktığınız ayna sayısı</li>
+<li>Gün (tarih) ve cihazınızda rastgele üretilen oyuncu numarası</li>
 </ul>
-<p>Oda boşaldığında bu bilgiler sunucudan tamamen silinir. Veritabanı yoktur,</p>
-<p>kalıcı kayıt tutulmaz, IP adresleri günlüğe yazılmaz.</p>
-<h2>2. Toplamadığımız veriler</h2>
+<p>Oyuncu numarası kimliğinize bağlı değildir; yalnızca her gün bir kez</p>
+<p>sayılmanızı sağlar ve hiçbir zaman geri gösterilmez. Ad yazmazsanız hiçbir</p>
+<p>şey gönderilmez. Veriler Supabase üzerinde, AB (Frankfurt) bölgesindeki</p>
+<p>veritabanında tutulur. Kaydınızın silinmesini istemek için adınızı ve</p>
+<p>tarihi aşağıdaki adrese yazmanız yeterli.</p>
+<h2>3. Ödüllü reklam (yalnızca Android)</h2>
+<p>Sezgi hakkınız bittiğinde, <strong>isterseniz</strong>, kısa bir video izleyip +1 sezgi</p>
+<p>alabilirsiniz. Reklam kendiliğinden açılmaz, oyunu bölmez; Günün aynasında,</p>
+<p>düelloda ve çevrimiçi yarışta sunulmaz.</p>
+<p>Videoyu <strong>Unity Ads</strong> (Unity Technologies) gösterir. Reklamı seçmek,</p>
+<p>gösterimi saymak ve sahtekârlığı önlemek için Unity; cihazınızın reklam</p>
+<p>kimliğini, IP adresinden çıkarılan yaklaşık konumunuzu, cihaz ve uygulama</p>
+<p>bilgilerini ve reklamla etkileşiminizi işler.</p>
 <ul>
-<li>Ad, soyad, e-posta, telefon, adres</li>
-<li>Konum bilgisi (GPS), cihaz kimliği, reklam kimliği</li>
-<li>Kişi listesi, fotoğraf, mikrofon, kamera</li>
-<li>Çerez tabanlı reklam ve izleme verisi</li>
+<li>"Reklamlar ilgi alanlarıma göre seçilebilir" kutusu **varsayılan olarak</li>
 </ul>
-<h2>3. Üçüncü taraflar</h2>
-<p><strong>Üçüncü taraf yoktur.</strong> Oyun çalışırken hiçbir dış siteye istek atmaz.</p>
-<p>Yazı tipleri de dahil her şey oyunun içindedir; oyun çevrimdışı da aynı</p>
-<p>şekilde çalışır. (1.8.0 öncesinde yazı tipleri Google Fonts üzerinden</p>
-<p>yükleniyordu ve bu istek sırasında IP adresiniz Google'a ulaşıyordu. Bu</p>
-<p>bağlantı tamamen kaldırıldı.)</p>
-<p>Steam üzerinden dağıtılan sürümde Valve'ın, Google Play üzerinden dağıtılan</p>
-<p>sürümde Google'ın kendi veri işleme kuralları geçerlidir; oyunun kendisi bu</p>
-<p>mağazalara ek bir veri göndermez.</p>
-<h3>3.1 Android sürümü</h3>
-<p>Android paketi oyunun web sürümünün birebir aynısıdır; bir WebView içinde</p>
-<p>çalışır. Tek izin <code>INTERNET</code>'tir ve yalnızca çevrimiçi yarış için</p>
-<p>kullanılır. Tek kişilik oyun internet olmadan da çalışır. Reklam kimliği</p>
-<p>istenmez, analiz paketi (SDK) yoktur, çökme raporu gönderilmez. Android'in</p>
-<p>kendi yedekleme özelliği açıktır: en iyi süreleriniz cihaz yedeğinize</p>
-<p>girebilir — bu yedek Google hesabınızda durur, bize ulaşmaz.</p>
-<h2>4. Çocuklar</h2>
-<p>Oyun her yaşa uygundur ve hiçbir yaş grubundan kişisel veri toplamaz.</p>
-<h2>5. Haklarınız</h2>
-<p>Kişisel veri işlemediğimiz için silme veya erişim talebi gerektirecek bir</p>
-<p>kaydımız bulunmuyor. Cihazınızdaki kayıtları tarayıcınızın "site verilerini</p>
-<p>temizle" seçeneğiyle dilediğiniz an silebilirsiniz.</p>
-<h2>6. Değişiklikler</h2>
-<p>Bu politika değişirse güncel sürüm oyunun deposunda yayımlanır ve yukarıdaki</p>
-<p>tarih güncellenir.</p>
-<h2>7. İletişim</h2>
+<p>  kapalıdır**; kapalıyken kişiselleştirilmiş reklam gösterilmez. Tercihinizi</p>
+<p>  Ayarlar'dan her an değiştirebilirsiniz.</p>
+<ul>
+<li>Android ayarlarından reklam kimliğinizi sıfırlayabilir ya da silebilirsiniz.</li>
+<li>Unity'nin gizlilik politikası:</li>
+</ul>
+<p>  https://unity.com/legal/game-player-and-app-user-privacy-policy</p>
+<h2>4. Çevrimiçi yarış</h2>
+<p>Çevrimiçi moda girdiğinizde yalnızca oyunun çalışması için gereken şunlar</p>
+<p>yarış sunucusuna gider ve <strong>yalnızca oyun sürerken bellekte tutulur</strong>:</p>
+<p>takma adınız, salon içindeki konumunuz ve bölümünüz, oda kodu ve süreniz.</p>
+<p>Oda boşalınca silinir. Veritabanı yoktur, IP adresi günlüğe yazılmaz.</p>
+<h2>5. Yapmadıklarımız</h2>
+<p>Verilerinizi satmayız. Gerçek adınıza, e-postanıza, telefonunuza, kişi</p>
+<p>listenize, fotoğraflarınıza, mikrofonunuza ya da kameranıza erişmeyiz.</p>
+<p>Hassas konum (GPS) istemeyiz.</p>
+<h2>6. Android izinleri</h2>
+<p><code>INTERNET</code> (sıralama, çevrimiçi yarış, reklam), <code>VIBRATE</code> (titreşim;</p>
+<p>ayarlardan kapatılır). Reklam ağı kendi kütüphanesiyle reklam kimliği</p>
+<p>iznini (<code>AD_ID</code>) ekler.</p>
+<h2>7. Çocuklar</h2>
+<p>Oyun 13 yaş ve üzerine yöneliktir; bilerek 13 yaş altından veri toplamayız.</p>
+<h2>8. Haklarınız</h2>
+<p>KVKK ve GDPR kapsamındaki erişim, düzeltme ve silme taleplerinizi</p>
+<p>aşağıdaki adrese iletebilirsiniz. Cihazınızdaki kayıtları uygulama</p>
+<p>verilerini temizleyerek dilediğiniz an silebilirsiniz.</p>
+<h2>9. Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürüm https://noethon.com/dev-aynasi/gizlilik.html</p>
+<p>adresinde yayımlanır ve yukarıdaki tarih güncellenir.</p>
+<h2>10. İletişim</h2>
 <p>Osman Melih Yılmaz — y.osmanmelih@gmail.com</p>
   <div class="alt">
     Dev Aynası · <a href="mailto:y.osmanmelih@gmail.com">y.osmanmelih@gmail.com</a>
